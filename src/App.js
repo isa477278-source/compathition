@@ -1,23 +1,18 @@
-import logo from './logo.svg';
-import './App.css';
+import Comment from "./components/Comment";
 
 function App() {
+
+  const user = {
+    avatar: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWqoaXwXAbRo_FoV6MmxLLzHUdRYAkTPx4JQ&s',
+    alt: 'cat',
+    name: 'Hello Kitty',
+    text: 'I hope you enjoy learning React',
+    date: new Date()
+
+  }
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Comment userInfo={user}/>
     </div>
   );
 }
